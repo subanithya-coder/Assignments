@@ -1,0 +1,40 @@
+Name:Suba
+Maths:100
+Science:89
+Social Studies:98
+Tamil:74
+English:79
+Average:88
+Grade:B
+Name:Ranjan
+Maths:67
+Science:67
+Social Studies:78
+Tamil:89
+English:56
+Average:71
+Grade:C
+Name:Nithya
+Maths:34
+Science:32
+Social Studies:45
+Tamil:56
+English:43
+Average:42
+Grade:E
+Name:Arun
+Maths:78
+Science:89
+Social Studies:56
+Tamil:45
+English:34
+Average:60
+Grade:D
+Name:Kumar
+Maths:34
+Science:56
+Social Studies:78
+Tamil:99
+English:100
+Average:73
+Grade:C
