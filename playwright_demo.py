@@ -52,7 +52,7 @@ with sync_playwright() as p:
     print("Live scores extracted successfully!")
     print("Saved to cricbuzz_live_scores.txt")
 
-    # Step 7: Take a screenshot of the text file  
+    # Step 7: Take a screenshot  
     screenshot_filename = f"cricbuzz_live_scores_{datetime.now().strftime('%Y%m%d_%H%M%S')}.png"
     page.screenshot(path=screenshot_filename)
     

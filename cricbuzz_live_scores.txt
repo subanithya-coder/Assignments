@@ -9,114 +9,115 @@ Rankings
 More
 Go Premium
 MATCHES
-BAN vs RSA - Trail by 290
-UAE vs INDA - INDA won
-DCP vs DV - Preview
-IREW vs SLW - SLW won
-BRHW vs MLRW - Need 41 off 31b
+SW vs ADKR - Innings Break
+RSAW vs INDW - Stumps
+AUS vs NZ - Stumps
+PAKW vs WIW - WIW won
+NZW vs BANW - Preview
 ALL
 AllLive NowToday
 INTERNATIONAL
-England tour of Australia, 2026
-Australia vs England
-2nd T20I
+New Zealand tour of Australia, 2026-27
+Australia vs New Zealand
+1st Test
 SA v BAN 2026
-Bangladesh vs South Africa
-LIVE
-2nd Test
+South Africa vs Bangladesh
+1st T20I
+Gelephu Men's T20I Series, 2026
+Thailand vs Bahrain
+9th Match
+Nepal A vs Maldives
+10th Match
+Cambodia tour of Indonesia, 2026
+Indonesia vs Cambodia
+1st T20I
+ICC Cricket World Cup Qualifier Play-off 2026
+Canada vs Italy
+9th Match
+Uganda vs Jersey
+10th Match
+Nepal vs United Arab Emirates
+11th Match
+Kuwait vs Namibia
+12th Match
+Uzbekistan tour of Singapore, 2026
+Singapore vs Uzbekistan
+1st T20I
+SA v ENG 2026-27
+Cricket South Africa Invitation XI vs England
+2 Days Warm-Up Match
 LEAGUE
 ILT20 026
-MI Emirates vs Gulf Giants
-5th Match
-Dubai Capitals vs Desert Vipers
-6th Match
-Syed Mushtaq Ali Trophy Elite 2026
-Rajasthan vs Karnataka
-Elite Group A
-Railways vs Jammu and Kashmir
-Elite Group B
-Jharkhand vs Baroda
-Elite Group A
-Haryana vs Bihar
-Elite Group B
-Puducherry vs Andhra
-Elite Group C
-Mumbai vs Odisha
-Elite Group D
-Uttarakhand vs Mumbai
-Elite Group D
-Madhya Pradesh vs Puducherry
-Elite Group C
-Karnataka vs Baroda
-Elite Group A
-Jammu and Kashmir vs Haryana
-Elite Group B
-Bengal vs Rajasthan
-Elite Group A
-Delhi vs Railways
-Elite Group B
-Kerala vs Himachal Pradesh
-Elite Group C
-Chhattisgarh vs Vidarbha
-Elite Group D
-Hyderabad vs Odisha
-Elite Group D
-Maharashtra vs Andhra
-Elite Group C
-Chandigarh vs Jharkhand
-Elite Group A
-Punjab vs Bihar
-Elite Group B
+Dubai Capitals vs Sharjah Warriorz
+23rd Match
+Sharjah Warriorz vs Abu Dhabi Knight Riders
+24th Match
+Dubai Capitals vs Gulf Giants
+25th Match
 DOMESTIC
-ACC Men's Asia Cup Rising Stars 2026
-United Arab Emirates vs India A
-11th Match, Group B
-Pakistan A vs Nepal
-12th Match, Group B
-Sri Lanka A vs India A
-1st Semi-Final (A1 v B2)
-Sheffield Shield 2026-27
-Queensland vs New South Wales
+England Lions tour of South Africa, 2026
+South Africa A vs England Lions
+1st Unofficial Test
+Super 90 League 2026
+Punjab Titans vs Eldoret Tigers
+12th Match
+Meru Thunders vs Haryana Warriors
 13th Match
-Tasmania vs Western Australia
+Delhi Royals vs Nairobi Lions
 14th Match
-South Australia vs Victoria
+London Giants vs Punjab Titans
 15th Match
-CSA Four-Day Series Division One 2026-27
-Boland vs Knights
-13th Match
-Western Province vs Titans
-14th Match
-Warriors vs Dolphins
-15th Match
-Lions vs North West - Eastvaal Renault Dragons
-16th Match
-Indian Softball Cricket League 2026
-Bihar Rising vs Andhra Warriors
-1st Match, Group B
-Up kings vs Telangana Singhams
-2nd Match, Group B
-Ireland A tour of Zimbabwe, 2026
-Zimbabwe A vs Ireland A
-4th unofficial ODI
-CSA Three-Day Series Division Two 2026-27
-Eastern Storm vs Northern Cape
+Plunket Shield 2026-27
+Auckland vs Wellington
+7th Match
+Northern Districts vs Canterbury
+8th Match
+Central Districts vs Otago
 9th Match
-WOMEN
-WBBL 2026
-Brisbane Heat Women vs Melbourne Renegades Women
+CSA Four-Day Series Division One 2026-27
+Western Province vs North West - Eastvaal Renault Dragons
+20th Match
+Lions vs Warriors
+21st Match
+Indian Softball Cricket League 2026
+Assam Rhinos vs OD Kalinga Knights
+52nd Match, Group C
+Delhi Dare Strikers vs UP Purvanchal
+53rd Match, Group C
+WB Maa Dugga Warriors vs Chola Kings Tamilnadu
+54th Match, Group C
+Himachal Titans vs OD Kalinga Knights
+55th Match, Group C
+Assam Rhinos vs WB Maa Dugga Warriors
+56th Match, Group C
+Chola Kings Tamilnadu vs UP Purvanchal
 LIVE
-33rd Match
-Sydney Thunder Women vs Adelaide Strikers Women
-34th Match
-Sydney Sixers Women vs Melbourne Stars Women
-35th Match
-ICC Women's Emerging Nations Trophy, 2026
-Ireland Women vs Sri Lanka Women
-Final
-Malaysia Women's T20I Tri-Series, 2026
-Malaysia Women vs China Women
-6th Match
+57th Match, Group C
+Delhi Dare Strikers vs Gujarat Badgers
+58th Match, Group C
+TBC vs TBC
+59th Match, Super 16 (C1 V C3)
+TBC vs TBC
+60th Match, Super 16 (C2 V C4)
+Chhattisgarh Cheetahs vs Kadhamba Kings Goa
+61st Match, Group A
+CSA Three-Day Series Division Two 2026-27
+South Western Districts vs Northern Cape
+10th Match
+KwaZulu-Natal Inland Tuskers vs Mpumalanga Rhinos
+11th Match
+Limpopo vs Eastern Storm
+12th Match
+WOMEN
+India Women tour of South Africa, 2026
+South Africa Women vs India Women
+One-off Test
+Pakistan Women tour of West Indies, 2026
+Pakistan Women vs West Indies Women
+1st T20I
+Bangladesh Women tour of New Zealand 2026
+New Zealand Women vs Bangladesh Women
+1st T20I
 Current Matches
 Current & Future Series
 Matches By Day
@@ -131,13 +132,12 @@ International
 League
 Domestic
 Women
-BANGLADESH TOUR OF SOUTH AFRICA, 2026
-2nd Test • Centurion, SuperSport Park
-Bangladesh
-91 & 113-3
-South Africa
-494-7 d
-Day 3: 2nd Session - Bangladesh trail by 290 runs
+NEW ZEALAND TOUR OF AUSTRALIA, 2026-27
+1st Test • Perth, Perth Stadium
+Australia
+294-6
+New Zealand
+Day 1: Stumps
 Live Score
 |
 Scorecard
@@ -145,11 +145,13 @@ Scorecard
 Full Commentary
 |
 News
-IRELAND A TOUR OF ZIMBABWE, 2026
-4th unofficial ODI • Harare, Harare Sports Club
-Zimbabwe A
-Ireland A
-Ireland A opt to bowl
+GELEPHU MEN'S T20I SERIES, 2026
+10th Match • Gelephu, Gelephu International Cricket Ground
+Nepal A
+271-3 (20)
+Maldives
+101 (17.4)
+Nepal A won by 164 runs
 Live Score
 |
 Scorecard
@@ -157,13 +159,13 @@ Scorecard
 Full Commentary
 |
 News
-SHEFFIELD SHIELD 2026-27
-14th Match • Perth, Perth Stadium
-Tasmania
-342 & 42-2
-Western Australia
-439
-Day 3: Stumps - Tasmania trail by 55 runs
+ENGLAND TOUR OF SOUTH AFRICA, 2026-27
+2 Days Warm-Up Match • Durban, Kingsmead
+Cricket South Africa Invitation XI
+52
+England
+232-6
+Day 1: Stumps - England lead by 180 runs
 Live Score
 |
 Scorecard
@@ -171,12 +173,11 @@ Scorecard
 Full Commentary
 |
 News
-15th Match • Adelaide, Adelaide Oval
-South Australia
-287
-Victoria
-275-3
-Day 2: Stumps - Victoria trail by 12 runs
+UZBEKISTAN TOUR OF SINGAPORE, 2026
+1st T20I • Singapore, Singapore National Cricket Ground
+Singapore
+Uzbekistan
+Singapore opt to bat
 Live Score
 |
 Scorecard
@@ -184,12 +185,12 @@ Scorecard
 Full Commentary
 |
 News
-13th Match • Sydney, Sydney Cricket Ground
-Queensland
-278 & 306-6 d
-New South Wales
-303 & 152-8
-Match drawn
+INTERNATIONAL LEAGUE T20 2026
+24th Match • Sharjah, Sharjah Cricket Stadium
+Sharjah Warriorz
+183-5 (20)
+Abu Dhabi Knight Riders
+Innings Break
 Live Score
 |
 Scorecard
@@ -197,13 +198,11 @@ Scorecard
 Full Commentary
 |
 News
-WOMENS BIG BASH LEAGUE 2026
-33rd Match • Melbourne, Junction Oval
-Brisbane Heat Women
-137-8 (20)
-Melbourne Renegades Women
-97-5 (14.4)
-Melbourne Renegades Women need 41 runs in 32 balls
+CSA FOUR-DAY SERIES DIVISION ONE 2026-27
+20th Match • Potchefstroom, Senwes Park
+Western Province
+North West - Eastvaal Renault Dragons
+Western Province opt to bat
 Live Score
 |
 Scorecard
@@ -211,12 +210,13 @@ Scorecard
 Full Commentary
 |
 News
-31st Match • Brisbane, Allan Border Field
-Adelaide Strikers Women
-179-4 (20)
-Brisbane Heat Women
-142-9 (20)
-Adelaide Strikers Women won by 37 runs
+SUPER 90 LEAGUE 2026
+13th Match • Nairobi, Gymkhana Club Ground
+Meru Thunders
+166-3 (15)
+Haryana Warriors
+167-3 (12.2)
+Haryana Warriors won by 7 wkts
 Live Score
 |
 Scorecard
@@ -224,13 +224,12 @@ Scorecard
 Full Commentary
 |
 News
-MALAYSIA WOMEN'S T20I TRI-SERIES, 2026
-6th Match • Kuala Lumpur, Bayuemas Oval
-Malaysia Women
-104-6 (20)
-China Women
-93 (19.3)
-Malaysia Women won by 11 runs
+12th Match • Nairobi, Gymkhana Club Ground
+Punjab Titans
+123-9 (15)
+Eldoret Tigers
+101-9 (15)
+Punjab Titans won by 22 runs
 Live Score
 |
 Scorecard
@@ -238,13 +237,64 @@ Scorecard
 Full Commentary
 |
 News
-ICC WOMEN'S EMERGING NATIONS TROPHY, 2026
-Final • Ajman, Karwan Cricket Ground
-Ireland Women
-96 (19.3)
-Sri Lanka Women
-99-4 (12.4)
-Sri Lanka Women won by 6 wkts
+INDIAN SOFTBALL CRICKET LEAGUE 2026
+56th Match, Group C • Bengaluru, Acharya Stadium
+Assam Rhinos
+69-6 (9)
+WB Maa Dugga Warriors
+71-8 (6.5)
+WB Maa Dugga Warriors won by 2 wkts
+Live Score
+|
+Scorecard
+|
+Full Commentary
+|
+News
+57th Match, Group C • Bengaluru, Acharya Stadium
+Chola Kings Tamilnadu
+12-4 (4)
+UP Purvanchal
+Chola Kings Tamilnadu opt to bat
+Live Score
+|
+Scorecard
+|
+Full Commentary
+|
+News
+55th Match, Group C • Bengaluru, Acharya Stadium
+Himachal Titans
+81-9 (9)
+OD Kalinga Knights
+74-6 (9)
+Himachal Titans won by 7 runs
+Live Score
+|
+Scorecard
+|
+Full Commentary
+|
+News
+54th Match, Group C • Bengaluru, Acharya Stadium
+WB Maa Dugga Warriors
+139-5 (9)
+Chola Kings Tamilnadu
+129-7 (9)
+WB Maa Dugga Warriors won by 10 runs
+Live Score
+|
+Scorecard
+|
+Full Commentary
+|
+News
+INDIA WOMEN TOUR OF SOUTH AFRICA, 2026
+One-off Test • Gqeberha, St George's Park
+South Africa Women
+276
+India Women
+Day 1: Stumps
 Live Score
 |
 Scorecard
@@ -253,24 +303,24 @@ Full Commentary
 |
 News
 FEATURED VIDEOS
-3:18
-Gill’s ploy to stick to a defensive field questionable: Dinesh Karthik
-5:15
-Preview: 2nd Test | New Zealand vs India
-4:20
-The secret behind Sooryavanshi’s batting? DK explains the science
+3:09
+IPL 2027: Who can SRH buy at the auction?
+4:07
+IPL 2027: Who can Mumbai Indians buy at the auction?
+4:51
+How did Mumbai Indians beat everyone to Pollard?
 More Videos
 LATEST NEWS
-'It really did hurt me': Khawaja on the Cummins presser
-27m ago
-Why Stokes can enter the IPL 2027 auction but Brook can't
-1h ago
-PBKS appoint Paras Mhambrey as bowling coach ahead of IPL 2027
+One win can change Bangladesh's momentum, believes Ripon
 2h ago
-Concussion rules Georgia Voll out of remainder of WBBL league phase
+Sarfaraz Khan set to lead Mumbai in Suryakumar Yadav's absence
 3h ago
-Half-hour call with 'idol' Yuvraj behind Sooryavanshi's record double
-4h ago
+Rattled Bangladesh seek salvation in T20I series
+5h ago
+Clayton's dream debut headlines eventful opening day
+5h ago
+How Rasikh Salam took to batting, and Baroda took the title
+11h ago
 More News
 APPS
 Android
