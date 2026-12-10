@@ -271,43 +271,94 @@ def student_entry_page():
                 st.success(f"Student record saved for {student_name.strip()}.")
                 st.rerun()
 
+# Use Container for colour padding each strudent record based on their grade. This is a more visually appealing way to display the records.
+
     st.markdown("### Existing student records")
+
     if not st.session_state.students:
         st.info("No student records have been added yet.")
         return
 
+# Grade-based colour configuration
+    grade_colors = {
+        "A": {"background": "#d4edda", "border": "#28a745"},
+        "B": {"background": "#e2f0d9", "border": "#7cb342"},
+        "C": {"background": "#d1ecf1", "border": "#17a2b8"},
+        "D": {"background": "#fff3cd", "border": "#ffc107"},
+        "E": {"background": "#f8d7da", "border": "#dc3545"}
+    }
+
     for index, student in enumerate(st.session_state.students):
-        with st.expander(
-            # Adding markdown feature based on the grade for visual clarity
-            if student['grade'] == "A":
-                f"🟢 {student['name']}  ·  Average: {student['average']:.2f}%  ·  Grade: {student['grade']}"
-            elif student['grade'] == "B":
-                f"🟩 {student['name']}  ·  Average: {student['average']:.2f}%  ·  Grade: {student['grade']}"
-            elif student['grade'] == "C":
-                f"🔵 {student['name']}  ·  Average: {student['average']:.2f}%  ·  Grade: {student['grade']}"
-            elif student['grade'] == "D":
-                f"🟠 {student['name']}  ·  Average: {student['average']:.2f}%  ·  Grade: {student['grade']}"
-            else:
-                f"🔴 {student['name']}  ·  Average: {student['average']:.2f}%  ·  Grade: {student['grade']}"
-            #f"{student['name']}  ·  Average: {student['average']:.2f}%  ·  Grade: {student['grade']}"
-        ):
-            st.write("**Current marks**")
-            for subject_index, subject in enumerate(st.session_state.subjects):
-                st.write(f"- {subject}: {student['marks'][subject_index]}")
+
+        grade = student["grade"]
+        colors = grade_colors.get(grade, grade_colors["E"])
+
+        # Coloured student record container
+        with st.container(border=True):
+
+            st.markdown(
+                f"""
+                <div style="
+                    background-color: {colors['background']};
+                    border-left: 6px solid {colors['border']};
+                    padding: 12px;
+                    border-radius: 6px;
+                    margin-bottom: 10px;
+                ">
+                    <h4 style="margin: 0; color: #222;">
+                        {student['name']}
+                    </h4>
+                    <p style="margin: 5px 0 0 0; color: #333;">
+                        Average: {student['average']:.2f}%
+                        &nbsp; | &nbsp;
+                        Grade: <b>{grade}</b>
+                    </p>
+                </div>
+                """,
+                unsafe_allow_html=True
+            )
+
+            # Expand/collapse student details
+            show_details = st.checkbox(
+                "View student details",
+                key=f"details_{index}"
+            )
+
+            if show_details:
+                st.write("**Current marks**")
+
+                for subject_index, subject in enumerate(
+                    st.session_state.subjects
+                ):
+                    st.write(
+                        f"- {subject}: "
+                        f"{student['marks'][subject_index]}"
+                    )
 
             edit_col, delete_col = st.columns(2)
+
             with edit_col:
-                if st.button("✏️ Edit this student", key=f"edit_open_{index}"):
+                if st.button(
+                    "✏️ Edit this student",
+                    key=f"edit_open_{index}"
+                ):
                     st.session_state.edit_student_index = index
                     st.rerun()
+
             with delete_col:
-                if st.button("🗑️ Delete this student", key=f"delete_{index}"):
+                if st.button(
+                    "🗑️ Delete this student",
+                    key=f"delete_{index}"
+                ):
                     st.session_state.students.pop(index)
+
                     if "edit_student_index" in st.session_state:
                         del st.session_state["edit_student_index"]
+
                     st.success("Student record deleted.")
                     st.rerun()
 
+    
     if "edit_student_index" in st.session_state:
         edit_index = st.session_state.edit_student_index
         if edit_index < len(st.session_state.students):
