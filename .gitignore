@@ -179,3 +179,5 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+cricbuzz_live_scores_20261125_025839.png
+cricbuzz_live_scores_20261209_214241.png
